@@ -1,0 +1,46 @@
+{
+  "currency": "EUR",
+  "origins": [
+    "ARN",
+    "NYO"
+  ],
+  "dests": [
+    "BBU",
+    "OTP"
+  ],
+  "season_start": "2027-04-01",
+  "season_end": "2027-05-31",
+  "thu_after": "18:00",
+  "sun_after": "15:00",
+  "mon_before": "23:00",
+  "max_oneway_minutes": 420,
+  "max_stops": 1,
+  "target_roundtrip": 150,
+  "near_window_days": 240,
+  "near_refresh_days": 1,
+  "far_refresh_days": 7,
+  "watch": [
+    {
+      "name": "Wizz W4 3236 / W4 3235",
+      "out": "W43236",
+      "ret": "W43235"
+    },
+    {
+      "name": "Norwegian D8 4545 / D8 4546",
+      "out": "D84545",
+      "ret": "D84546"
+    }
+  ],
+  "ntfy_topic": "",
+  "discounts": [
+    {
+      "name": "Wizz Discount Club",
+      "carriers": [
+        "W4",
+        "W6",
+        "W9"
+      ],
+      "amount": 10
+    }
+  ]
+}
